@@ -72,7 +72,13 @@
     --font-body:'Work Sans',system-ui,sans-serif;
   }
   *{box-sizing:border-box;}
-  html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden;}
+  html,body{margin:0;padding:0;max-width:100%;}
+  /* overflow-x:hidden lives on #page-wrap (below), not on html/body: a sticky
+     header breaks in Safari/WebKit (and iOS as a result) if any ancestor of it
+     has overflow set to anything but visible. Keeping html/body overflow-visible
+     and clipping horizontal bleed one level lower, inside #page-wrap, keeps the
+     sticky header working on iPhone while still trimming any decorative bleed. */
+  #page-wrap{overflow-x:hidden;}
   body{
     background:var(--paper);
     color:var(--ink);
@@ -277,6 +283,7 @@
   </nav>
 </header>
 
+<div id="page-wrap">
 <!-- ============ HERO ============ -->
 <style>
   .hero{
@@ -1672,6 +1679,7 @@ var ZIP_TO_CITY = {
     });
   })();
 </script>
+</div><!-- /#page-wrap -->
 
 </body>
 </html>
