@@ -297,6 +297,7 @@
     nav.links{display:none;}
     .brand-text span{display:none;}
     .mobile-toggle{display:flex;}
+    .nav-text-btn{display:none;}
   }
   @media (max-width:480px){
     .phone-chip{display:none;}
@@ -326,6 +327,7 @@
         <span>(216) 394-7612</span>
       </a>
       <a class="btn btn-brass" href="#contact">Free Quote</a>
+      <a class="btn btn-ghost nav-text-btn" href="sms:+12163947612" target="_top" style="white-space:nowrap;">Text Us</a>
       <button type="button" class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
@@ -339,6 +341,7 @@
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
     <a href="tel:+12163947612" target="_top">Call (216) 394-7612</a>
+    <a href="sms:+12163947612" target="_top">Text (216) 394-7612</a>
   </nav>
 </header>
 
@@ -538,6 +541,7 @@
       <p class="lede">Flex Commercial Services handles the day-to-day cleaning and turnover work for offices, retail spaces, and managed properties across Greater Cleveland — so property managers and business owners can stop thinking about it.</p>
       <div class="hero-actions">
         <a class="btn btn-brass" href="#contact">Request a Free Quote</a>
+        <a class="btn btn-ghost" style="border-color:rgba(255,255,255,0.25);color:#f3f1ea" href="sms:+12163947612" target="_top">Text Us to Schedule</a>
         <a class="btn btn-ghost" style="border-color:rgba(255,255,255,0.25);color:#f3f1ea" href="#services">See Our Services</a>
       </div>
       <div class="hero-stats">
@@ -1594,7 +1598,7 @@ var ZIP_TO_CITY = {
             <textarea id="qfMsg" name="What you need cleaned" required></textarea>
           </div>
           <button type="submit" class="btn btn-brass qf-submit">Request a Free Quote</button>
-          <p class="qf-note">We'll never share your info. One-time setup note: the very first submission through this form also sends Flex Commercial Services one confirmation email to approve before replies start flowing automatically.</p>
+          <p class="qf-note">We'll never share your info.</p>
         </form>
         <div class="qf-success" id="qfSuccess">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
@@ -1603,9 +1607,13 @@ var ZIP_TO_CITY = {
         </div>
       </div>
       <div class="reach">
+        <a class="reach-btn" href="sms:+12163947612" target="_top">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <div><strong>Text us to schedule</strong><span>(216) 394-7612 — fastest way to reach us</span></div>
+        </a>
         <a class="reach-btn" href="tel:+12163947612" target="_top">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-          <div><strong>Call or text us</strong><span>(216) 394-7612 — Mon–Sat</span></div>
+          <div><strong>Call us</strong><span>(216) 394-7612 — Mon–Sat</span></div>
         </a>
         <a class="reach-btn" href="mailto:teamflexcommercialservices@gmail.com?subject=Quote%20Request&body=Property%20address%3A%0AProperty%20type%3A%0AWhat%20you%20need%20cleaned%3A%0ABest%20way%20to%20reach%20you%3A" target="_top">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4zM22 6l-10 7L2 6"/></svg></div>
